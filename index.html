@@ -20,430 +20,75 @@
       --success: #22c55e;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-    }
-
-    body {
-      background-color: var(--bg-dark);
-      color: var(--text-main);
-      line-height: 1.6;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    header {
-      background: rgba(17, 24, 39, 0.96);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      backdrop-filter: blur(8px);
-    }
-
-    .nav-wrap {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      cursor: pointer;
-    }
-
-    .badge {
-      width: 42px;
-      height: 42px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, var(--gold), #8c6d1f);
-      color: #090d16;
-      font-weight: 900;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 16px;
-      letter-spacing: 0.5px;
-      box-shadow: 0 0 12px rgba(212, 175, 55, 0.35);
-      overflow: hidden;
-    }
-
-    .badge img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .brand-text h1 {
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-    }
-
-    .brand-text span {
-      display: block;
-      font-size: 11px;
-      color: var(--gold);
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      font-weight: 600;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .nav-btn {
-      background: transparent;
-      border: 1px solid transparent;
-      color: var(--text-muted);
-      padding: 8px 14px;
-      border-radius: 6px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .nav-btn:hover {
-      color: var(--text-main);
-      background: rgba(255, 255, 255, 0.05);
-    }
-
-    .nav-btn.active {
-      color: var(--text-main);
-      background: var(--bg-card);
-      border-color: var(--blue);
-    }
-
-    .nav-btn.ia-tab.active {
-      color: var(--gold);
-      background: var(--gold-soft);
-      border-color: var(--gold);
-    }
-
-    main {
-      flex: 1;
-      max-width: 1200px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 28px 20px 60px;
-    }
-
-    .view {
-      display: none;
-      animation: fadeIn 0.2s ease-in-out;
-    }
-
-    .view.active {
-      display: block;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(4px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .hero {
-      background: linear-gradient(135deg, #111827 0%, #0f172a 60%, #1e1b18 100%);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 42px 32px;
-      margin-bottom: 26px;
-    }
-
-    .hero.ia-hero {
-      border-color: rgba(212, 175, 55, 0.45);
-      background: linear-gradient(135deg, #111827 0%, #16140e 100%);
-    }
-
-    .pill {
-      display: inline-block;
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.7px;
-      text-transform: uppercase;
-      margin-bottom: 14px;
-      background: rgba(59, 130, 246, 0.16);
-      color: #60a5fa;
-      border: 1px solid rgba(59, 130, 246, 0.35);
-    }
-
-    .pill.gold {
-      background: var(--gold-soft);
-      color: var(--gold);
-      border-color: rgba(212, 175, 55, 0.45);
-    }
-
-    .hero h2 {
-      font-size: clamp(26px, 4vw, 38px);
-      font-weight: 800;
-      margin-bottom: 12px;
-      line-height: 1.2;
-    }
-
-    .hero p {
-      color: var(--text-muted);
-      max-width: 740px;
-      font-size: 16px;
-      margin-bottom: 22px;
-    }
-
-    .btn-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 20px;
-      border-radius: 8px;
-      font-size: 14px;
-      font-weight: 700;
-      text-decoration: none;
-      cursor: pointer;
-      border: 1px solid transparent;
-      transition: all 0.2s ease;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+    body { background-color: var(--bg-dark); color: var(--text-main); line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+    header { background: rgba(17, 24, 39, 0.96); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); }
+    .nav-wrap { max-width: 1200px; margin: 0 auto; padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+    .badge { width: 42px; height: 42px; border-radius: 8px; background: linear-gradient(135deg, var(--gold), #8c6d1f); color: #090d16; font-weight: 900; display: flex; align-items: center; justify-content: center; font-size: 16px; letter-spacing: 0.5px; box-shadow: 0 0 12px rgba(212, 175, 55, 0.35); overflow: hidden; }
+    .brand-text h1 { font-size: 18px; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; }
+    .brand-text span { display: block; font-size: 11px; color: var(--gold); letter-spacing: 1px; text-transform: uppercase; font-weight: 600; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; }
+    .nav-btn { background: transparent; border: 1px solid transparent; color: var(--text-muted); padding: 8px 14px; border-radius: 6px; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s ease; }
+    .nav-btn:hover { color: var(--text-main); background: rgba(255, 255, 255, 0.05); }
+    .nav-btn.active { color: var(--text-main); background: var(--bg-card); border-color: var(--blue); }
+    .nav-btn.ia-tab.active { color: var(--gold); background: var(--gold-soft); border-color: var(--gold); }
+    main { flex: 1; max-width: 1200px; width: 100%; margin: 0 auto; padding: 28px 20px 60px; }
+    .view { display: none; animation: fadeIn 0.2s ease-in-out; }
+    .view.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .hero { background: linear-gradient(135deg, #111827 0%, #0f172a 60%, #1e1b18 100%); border: 1px solid var(--border); border-radius: 14px; padding: 42px 32px; margin-bottom: 26px; }
+    .hero.ia-hero { border-color: rgba(212, 175, 55, 0.45); background: linear-gradient(135deg, #111827 0%, #16140e 100%); }
+    .pill { display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; margin-bottom: 14px; background: rgba(59, 130, 246, 0.16); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.35); }
+    .pill.gold { background: var(--gold-soft); color: var(--gold); border-color: rgba(212, 175, 55, 0.45); }
+    .hero h2 { font-size: clamp(26px, 4vw, 38px); font-weight: 800; margin-bottom: 12px; line-height: 1.2; }
+    .hero p { color: var(--text-muted); max-width: 740px; font-size: 16px; margin-bottom: 22px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 20px; border-radius: 8px; font-size: 14px; font-weight: 700; text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: all 0.2s ease; }
     .btn-primary { background: var(--blue); color: #fff; }
-    .btn-primary:hover { background: var(--blue-hover); }
     .btn-gold { background: var(--gold); color: #090d16; }
-    .btn-gold:hover { background: #e5c352; }
-    .btn-outline {
-      background: transparent;
-      color: var(--text-main);
-      border-color: var(--border);
-    }
-    .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.06);
-      border-color: var(--text-muted);
-    }
-
-    .section-title {
-      font-size: 20px;
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-      margin-bottom: 28px;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 18px;
-      margin-bottom: 28px;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px;
-    }
-
+    .btn-outline { background: transparent; color: var(--text-main); border-color: var(--border); }
+    .section-title { font-size: 20px; font-weight: 700; margin-bottom: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; margin-bottom: 28px; }
+    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
     .card.gold-border { border-top: 3px solid var(--gold); }
     .card.blue-border { border-top: 3px solid var(--blue); }
-
     .card h3 { font-size: 17px; margin-bottom: 8px; }
     .card p { font-size: 14px; color: var(--text-muted); margin-bottom: 14px; }
-
-    .rank-tag {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: var(--gold);
-      background: var(--gold-soft);
-      border: 1px solid rgba(212, 175, 55, 0.35);
-      padding: 2px 8px;
-      border-radius: 4px;
-      margin-bottom: 8px;
-    }
-
-    .notice-box {
-      background: rgba(212, 175, 55, 0.08);
-      border-left: 4px solid var(--gold);
-      padding: 14px 18px;
-      border-radius: 6px;
-      font-size: 14px;
-      color: #e5e7eb;
-      margin-bottom: 24px;
-    }
-
-    /* Gate */
-    .gate-box {
-      max-width: 520px;
-      margin: 12px auto 28px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-top: 3px solid var(--gold);
-      border-radius: 12px;
-      padding: 28px;
-    }
-
-    .gate-error {
-      color: var(--danger);
-      font-size: 13px;
-      font-weight: 600;
-      margin-top: 10px;
-      display: none;
-    }
-
-    .station-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .access-badge {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--success);
-      background: rgba(34, 197, 94, 0.12);
-      border: 1px solid rgba(34, 197, 94, 0.35);
-      padding: 6px 12px;
-      border-radius: 999px;
-    }
-
-    .sub-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 12px;
-    }
-
-    .sub-tab {
-      background: var(--bg-panel);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      padding: 9px 16px;
-      border-radius: 8px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
+    .rank-tag { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; color: var(--gold); background: var(--gold-soft); border: 1px solid rgba(212, 175, 55, 0.35); padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; }
+    .notice-box { background: rgba(212, 175, 55, 0.08); border-left: 4px solid var(--gold); padding: 14px 18px; border-radius: 6px; font-size: 14px; color: #e5e7eb; margin-bottom: 24px; }
+    .gate-box { max-width: 520px; margin: 12px auto 28px; background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--gold); border-radius: 12px; padding: 28px; }
+    .gate-error { color: var(--danger); font-size: 13px; font-weight: 600; margin-top: 10px; display: none; }
+    .station-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 16px; }
+    .access-badge { font-size: 13px; font-weight: 700; color: var(--success); background: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.35); padding: 6px 12px; border-radius: 999px; }
+    .sub-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+    .sub-tab { background: var(--bg-panel); border: 1px solid var(--border); color: var(--text-muted); padding: 9px 16px; border-radius: 8px; font-size: 14px; font-weight: 600; cursor: pointer; }
     .sub-tab.active { background: var(--blue); color: #fff; border-color: var(--blue); }
     .sub-tab.gold.active { background: var(--gold); color: #090d16; border-color: var(--gold); }
-
     .station-panel { display: none; }
     .station-panel.active { display: block; }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
-      margin-bottom: 14px;
-    }
-
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin-bottom: 12px;
-    }
-
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 14px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
     label { font-size: 13px; font-weight: 600; color: #d1d5db; }
-
-    input, select, textarea {
-      background: var(--bg-dark);
-      border: 1px solid var(--border);
-      color: var(--text-main);
-      padding: 10px 12px;
-      border-radius: 7px;
-      font-size: 14px;
-      width: 100%;
-    }
-
-    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--blue); }
+    input, select, textarea { background: var(--bg-dark); border: 1px solid var(--border); color: var(--text-main); padding: 10px 12px; border-radius: 7px; font-size: 14px; width: 100%; }
     textarea { min-height: 95px; resize: vertical; }
-
-    .output-box {
-      background: #060910;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 14px;
-      font-family: "Courier New", monospace;
-      font-size: 13px;
-      color: #e5e7eb;
-      white-space: pre-wrap;
-      margin-top: 14px;
-      min-height: 90px;
-    }
-
-    .copy-msg {
-      font-size: 13px;
-      color: var(--success);
-      font-weight: 600;
-      display: none;
-    }
-
-    .lookup-result {
-      margin-top: 14px;
-      padding: 14px;
-      border-radius: 8px;
-      background: var(--bg-dark);
-      border: 1px solid var(--border);
-      font-size: 14px;
-      display: none;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      background: var(--bg-panel);
-      text-align: center;
-      padding: 20px;
-      font-size: 13px;
-      color: var(--text-muted);
-    }
+    .output-box { background: #060910; border: 1px solid var(--border); border-radius: 8px; padding: 14px; font-family: "Courier New", monospace; font-size: 13px; color: #e5e7eb; white-space: pre-wrap; margin-top: 14px; min-height: 90px; }
+    .copy-msg { font-size: 13px; color: var(--success); font-weight: 600; display: none; }
+    .lookup-result { margin-top: 14px; padding: 14px; border-radius: 8px; background: var(--bg-dark); border: 1px solid var(--border); font-size: 14px; display: none; }
+    footer { border-top: 1px solid var(--border); background: var(--bg-panel); text-align: center; padding: 20px; font-size: 13px; color: var(--text-muted); }
   </style>
 </head>
 <body>
-
   <header>
     <div class="nav-wrap">
       <div class="brand" onclick="switchView('home')">
-        <!-- Optional: Replace RLA text below with <img src="YOUR_LOGO_URL" alt="RLA Badge" /> -->
         <div class="badge" id="brand-badge">RLA</div>
         <div class="brand-text">
           <h1>Rookie Los Angeles</h1>
           <span>Professional Standards &amp; RP Hub</span>
         </div>
       </div>
-
       <nav>
         <button class="nav-btn active" data-target="home" onclick="switchView('home')">Home</button>
         <button class="nav-btn" data-target="station" onclick="switchView('station')">Personnel Station</button>
@@ -455,27 +100,21 @@
   </header>
 
   <main>
-
-    <!-- MAIN HOME PAGE -->
     <section id="view-home" class="view active">
       <div class="hero">
         <span class="pill">Official Community Portal</span>
         <h2>High Standards. Realistic Operations. Accountability.</h2>
-        <p>
-          Welcome to <strong>Rookie Los Angeles</strong>. Access the locked Personnel Station, review the Chain of Command, file an Internal Affairs report, or explore our active divisions.
-        </p>
+        <p>Welcome to <strong>Rookie Los Angeles</strong>. Access the locked Personnel Station, review the Chain of Command, file an Internal Affairs report, or explore our active divisions.</p>
         <div class="btn-row">
           <button class="btn btn-primary" onclick="switchView('station')">Open Personnel Station</button>
           <button class="btn btn-gold" onclick="switchView('ia')">Internal Affairs Portal</button>
           <button class="btn btn-outline" onclick="switchView('roster')">View Roster</button>
-          <a class="btn btn-outline" href="https://discord.gg/bq2AMJq9SW" target="_blank">Join Discord Server</a>
+          <a class="btn btn-outline" href="https://discord.gg/bq2AMJq9SW" target="_blank" rel="noopener noreferrer">Join Discord Server</a>
         </div>
       </div>
-
       <div class="notice-box">
         <strong>Recruitment Notice:</strong> All new members joining the Rookie Los Angeles Discord server must complete a <strong>short application upon joining</strong> before being fully accepted.
       </div>
-
       <h3 class="section-title">Quick Access</h3>
       <div class="grid-3">
         <div class="card blue-border">
@@ -496,23 +135,16 @@
       </div>
     </section>
 
-    <!-- PERSONNEL STATION -->
     <section id="view-station" class="view">
       <div class="hero">
         <span class="pill">Authorized Personnel Workspace</span>
         <h2>Division Personnel Station</h2>
-        <p>
-          Unlock with your division PIN to complete paperwork and copy formatted logs for Discord. Webhooks can be wired in later once the owner sets up the channels.
-        </p>
+        <p>Unlock with your division PIN to complete paperwork and copy formatted logs for Discord.</p>
       </div>
-
-      <!-- Passcode Gate -->
       <div id="station-gate" class="gate-box">
         <span class="pill gold">Passcode Required</span>
         <h3 style="margin-bottom: 6px;">Unlock Personnel Station</h3>
-        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 14px;">
-          Enter your Staff/Patrol PIN (<code>RLA-2026</code>) or IA/Command PIN (<code>PSD-2026</code>). You can change these inside the <code>&lt;script&gt;</code> section.
-        </p>
+        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 14px;">Enter your Staff/Patrol PIN (<code>RLA-2026</code>) or IA/Command PIN (<code>PSD-2026</code>).</p>
         <div class="form-group">
           <label for="station-pin-input">Access PIN</label>
           <input type="password" id="station-pin-input" placeholder="Enter PIN" onkeydown="if(event.key==='Enter') unlockStation()" />
@@ -520,404 +152,139 @@
         <button class="btn btn-gold" onclick="unlockStation()">Unlock Station</button>
         <div id="gate-error" class="gate-error">Invalid PIN. Please check with High Command.</div>
       </div>
-
-      <!-- Unlocked Content -->
       <div id="station-unlocked" style="display: none;">
         <div class="station-toolbar">
           <span id="access-level-badge" class="access-badge">✓ Access Granted</span>
           <button class="btn btn-outline" onclick="lockStation()">Lock Station</button>
         </div>
-
         <div class="sub-tabs">
           <button class="sub-tab gold active" data-panel="panel-ia" onclick="switchStation('panel-ia', this)">Internal Affairs (PSD)</button>
           <button class="sub-tab" data-panel="panel-patrol" onclick="switchStation('panel-patrol', this)">Patrol &amp; Incident Reports</button>
           <button class="sub-tab" data-panel="panel-staff" onclick="switchStation('panel-staff', this)">Staff &amp; Disciplinary Log</button>
         </div>
-
-        <!-- IA Paperwork -->
         <div id="panel-ia" class="station-panel active card gold-border">
           <h3>Internal Affairs — Case &amp; Complaint Report</h3>
-          <p>Document incoming complaints, investigation findings, and case numbers for the Professional Standards Division.</p>
-
           <div class="form-grid">
-            <div class="form-group">
-              <label>Case Number</label>
-              <input type="text" id="ia-case" placeholder="e.g., PSD-2026-015" />
-            </div>
-            <div class="form-group">
-              <label>Investigating Agent</label>
-              <input type="text" id="ia-agent" placeholder="Your Username / Badge #" />
-            </div>
-            <div class="form-group">
-              <label>Subject of Investigation</label>
-              <input type="text" id="ia-subject" placeholder="Officer / Staff Username" />
-            </div>
-            <div class="form-group">
-              <label>Case Status</label>
-              <select id="ia-status">
-                <option>Open - Under Review</option>
-                <option>Pending Interview</option>
-                <option>Closed - Substantiated</option>
-                <option>Closed - Unsubstantiated</option>
-                <option>Closed - Dismissed</option>
-              </select>
-            </div>
+            <div class="form-group"><label>Case Number</label><input type="text" id="ia-case" placeholder="e.g., PSD-2026-015" /></div>
+            <div class="form-group"><label>Investigating Agent</label><input type="text" id="ia-agent" placeholder="Your Username / Badge #" /></div>
+            <div class="form-group"><label>Subject of Investigation</label><input type="text" id="ia-subject" placeholder="Officer / Staff Username" /></div>
+            <div class="form-group"><label>Case Status</label><select id="ia-status"><option>Open - Under Review</option><option>Pending Interview</option><option>Closed - Substantiated</option><option>Closed - Unsubstantiated</option><option>Closed - Dismissed</option></select></div>
           </div>
-          <div class="form-group">
-            <label>Summary of Allegations / Findings</label>
-            <textarea id="ia-summary" placeholder="Enter factual details, SOP violations cited, or evidence links..."></textarea>
-          </div>
-
-          <div class="btn-row">
-            <button class="btn btn-gold" onclick="generateIALog()">Generate Discord Log</button>
-            <button class="btn btn-outline" onclick="copyText('ia-output', 'ia-copied')">Copy for Discord</button>
-            <span id="ia-copied" class="copy-msg">✓ Copied!</span>
-          </div>
+          <div class="form-group"><label>Summary of Allegations / Findings</label><textarea id="ia-summary"></textarea></div>
+          <div class="btn-row"><button class="btn btn-gold" onclick="generateIALog()">Generate Discord Log</button><button class="btn btn-outline" onclick="copyText('ia-output', 'ia-copied')">Copy for Discord</button><span id="ia-copied" class="copy-msg">✓ Copied!</span></div>
           <div id="ia-output" class="output-box">Your formatted Internal Affairs log will appear here...</div>
         </div>
-
-        <!-- Patrol Paperwork -->
         <div id="panel-patrol" class="station-panel card blue-border">
           <h3>Patrol Division — Incident &amp; Arrest Report</h3>
-          <p>Log felony stops, arrests, pursuits, or major incidents from your shift.</p>
-
           <div class="form-grid">
-            <div class="form-group">
-              <label>Officer Name / Callsign</label>
-              <input type="text" id="patrol-officer" placeholder="e.g., Smokey | 1A-04" />
-            </div>
-            <div class="form-group">
-              <label>Department</label>
-              <select id="patrol-dept">
-                <option>Los Angeles Police Department</option>
-                <option>LA County Sheriff's Department</option>
-                <option>California Highway Patrol</option>
-                <option>LA Fire &amp; EMS</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label>Suspect / Civilian Involved</label>
-              <input type="text" id="patrol-suspect" placeholder="Username / Character Name" />
-            </div>
-            <div class="form-group">
-              <label>Location &amp; Charges</label>
-              <input type="text" id="patrol-charges" placeholder="e.g., Evading, Reckless Driving" />
-            </div>
+            <div class="form-group"><label>Officer Name / Callsign</label><input type="text" id="patrol-officer" /></div>
+            <div class="form-group"><label>Department</label><select id="patrol-dept"><option>Los Angeles Police Department</option><option>LA County Sheriff's Department</option><option>California Highway Patrol</option><option>LA Fire &amp; EMS</option></select></div>
+            <div class="form-group"><label>Suspect / Civilian Involved</label><input type="text" id="patrol-suspect" /></div>
+            <div class="form-group"><label>Location &amp; Charges</label><input type="text" id="patrol-charges" /></div>
           </div>
-          <div class="form-group">
-            <label>Incident Narrative</label>
-            <textarea id="patrol-narrative" placeholder="Describe what happened during the stop or incident..."></textarea>
-          </div>
-
-          <div class="btn-row">
-            <button class="btn btn-primary" onclick="generatePatrolLog()">Generate Discord Log</button>
-            <button class="btn btn-outline" onclick="copyText('patrol-output', 'patrol-copied')">Copy for Discord</button>
-            <span id="patrol-copied" class="copy-msg">✓ Copied!</span>
-          </div>
+          <div class="form-group"><label>Incident Narrative</label><textarea id="patrol-narrative"></textarea></div>
+          <div class="btn-row"><button class="btn btn-primary" onclick="generatePatrolLog()">Generate Discord Log</button><button class="btn btn-outline" onclick="copyText('patrol-output', 'patrol-copied')">Copy for Discord</button><span id="patrol-copied" class="copy-msg">✓ Copied!</span></div>
           <div id="patrol-output" class="output-box">Your formatted Patrol Incident Report will appear here...</div>
         </div>
-
-        <!-- Staff Paperwork -->
         <div id="panel-staff" class="station-panel card blue-border">
           <h3>Staff &amp; Command — Disciplinary / Punishment Log</h3>
-          <p>Record formal warnings, strikes, suspensions, or terminations in accordance with server SOPs.</p>
-
           <div class="form-grid">
-            <div class="form-group">
-              <label>Staff Member Issuing Action</label>
-              <input type="text" id="staff-issuer" placeholder="Your Username &amp; Rank" />
-            </div>
-            <div class="form-group">
-              <label>Member Disciplined</label>
-              <input type="text" id="staff-member" placeholder="Target Username" />
-            </div>
-            <div class="form-group">
-              <label>Action Taken</label>
-              <select id="staff-action">
-                <option>Verbal Warning</option>
-                <option>Written Warning</option>
-                <option>Strike 1</option>
-                <option>Strike 2</option>
-                <option>Suspension</option>
-                <option>Termination / Removal</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label>SOP / Rule Violated</label>
-              <input type="text" id="staff-rule" placeholder="e.g., Section 3.2 - Disrespect to Command" />
-            </div>
+            <div class="form-group"><label>Staff Member Issuing Action</label><input type="text" id="staff-issuer" /></div>
+            <div class="form-group"><label>Member Disciplined</label><input type="text" id="staff-member" /></div>
+            <div class="form-group"><label>Action Taken</label><select id="staff-action"><option>Verbal Warning</option><option>Written Warning</option><option>Strike 1</option><option>Strike 2</option><option>Suspension</option><option>Termination / Removal</option></select></div>
+            <div class="form-group"><label>SOP / Rule Violated</label><input type="text" id="staff-rule" /></div>
           </div>
-          <div class="form-group">
-            <label>Notes &amp; Evidence</label>
-            <textarea id="staff-notes" placeholder="Reason for action and any ticket/screenshot references..."></textarea>
-          </div>
-
-          <div class="btn-row">
-            <button class="btn btn-primary" onclick="generateStaffLog()">Generate Discord Log</button>
-            <button class="btn btn-outline" onclick="copyText('staff-output', 'staff-copied')">Copy for Discord</button>
-            <span id="staff-copied" class="copy-msg">✓ Copied!</span>
-          </div>
+          <div class="form-group"><label>Notes &amp; Evidence</label><textarea id="staff-notes"></textarea></div>
+          <div class="btn-row"><button class="btn btn-primary" onclick="generateStaffLog()">Generate Discord Log</button><button class="btn btn-outline" onclick="copyText('staff-output', 'staff-copied')">Copy for Discord</button><span id="staff-copied" class="copy-msg">✓ Copied!</span></div>
           <div id="staff-output" class="output-box">Your formatted Disciplinary Log will appear here...</div>
         </div>
       </div>
     </section>
 
-    <!-- INTERNAL AFFAIRS PUBLIC PORTAL -->
     <section id="view-ia" class="view">
       <div class="hero ia-hero">
         <span class="pill gold">Professional Standards Division</span>
         <h2>Internal Affairs Portal</h2>
-        <p>
-          Dedicated to upholding integrity, accountability, and real-world operational standards across every department in Rookie Los Angeles.
-        </p>
         <div class="btn-row">
-          <a class="btn btn-gold" href="https://forms.google.com" target="_blank">Submit a Complaint</a>
-          <a class="btn btn-outline" href="https://forms.google.com" target="_blank">Apply for Internal Affairs</a>
-          <a class="btn btn-outline" href="https://docs.google.com" target="_blank">View PSD SOPs</a>
+          <a class="btn btn-gold" href="https://forms.google.com" target="_blank" rel="noopener noreferrer">Submit a Complaint</a>
+          <a class="btn btn-outline" href="https://forms.google.com" target="_blank" rel="noopener noreferrer">Apply for Internal Affairs</a>
+          <a class="btn btn-outline" href="https://docs.google.com" target="_blank" rel="noopener noreferrer">View PSD SOPs</a>
         </div>
       </div>
-
       <div class="grid-2">
         <div class="card gold-border">
           <h3>Public Case Status Lookup</h3>
-          <p>Enter a Case ID (try <code>IA-2026-001</code> or <code>PSD-2026-014</code>) to check its current status.</p>
-          <div class="form-group">
-            <input type="text" id="lookup-input" placeholder="Enter Case ID (e.g. IA-2026-001)" />
-          </div>
+          <div class="form-group"><input type="text" id="lookup-input" placeholder="Enter Case ID (e.g. IA-2026-001)" /></div>
           <button class="btn btn-gold" onclick="lookupCase()">Check Status</button>
           <div id="lookup-result" class="lookup-result"></div>
         </div>
-
         <div class="card gold-border">
           <h3>Division Directives</h3>
-          <p>Every investigation follows strict procedural fairness:</p>
           <ul style="padding-left: 18px; color: var(--text-muted); font-size: 14px; line-height: 1.9;">
             <li>All reports require factual statements and valid evidence when available.</li>
-            <li>Active investigations are strictly confidential and never discussed in public channels.</li>
-            <li>Staff members under review remain subject to High Command oversight.</li>
-            <li>False or malicious complaints may result in disciplinary action.</li>
+            <li>Active investigations are strictly confidential.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- CHAIN OF COMMAND / ROSTER -->
     <section id="view-roster" class="view">
-      <div class="hero">
-        <span class="pill gold">Leadership &amp; Oversight</span>
-        <h2>Chain of Command</h2>
-        <p>Official leadership roster for Rookie Los Angeles. Update names, callsigns, and divisions as promotions happen.</p>
-      </div>
-
-      <h3 class="section-title">High Command</h3>
+      <div class="hero"><span class="pill gold">Leadership &amp; Oversight</span><h2>Chain of Command</h2></div>
       <div class="grid-3">
-        <div class="card gold-border">
-          <span class="rank-tag">Owner / Founder</span>
-          <h3>[Owner Name]</h3>
-          <p>Executive oversight, server direction, and final approvals.</p>
-        </div>
-        <div class="card gold-border">
-          <span class="rank-tag">Co-Owner &amp; PSD Lead</span>
-          <h3>Smokey</h3>
-          <p>Community operations, staff compliance, and Internal Affairs oversight.</p>
-        </div>
-        <div class="card gold-border">
-          <span class="rank-tag">Deputy Command</span>
-          <h3>[Open Slot]</h3>
-          <p>Session coordination, SOP enforcement, and department audits.</p>
-        </div>
-      </div>
-
-      <h3 class="section-title">Internal Affairs &amp; Department Heads</h3>
-      <div class="grid-2">
-        <div class="card blue-border">
-          <span class="rank-tag">PSD Investigators</span>
-          <h3>Internal Affairs Unit</h3>
-          <p>Lead: [Assign Lead] &bull; Investigators: [Assign Agents]</p>
-        </div>
-        <div class="card blue-border">
-          <span class="rank-tag">Law Enforcement &amp; Fire</span>
-          <h3>Department Heads</h3>
-          <p>LAPD: [TBD] &bull; LASD: [TBD] &bull; CHP: [TBD] &bull; Fire/EMS: [TBD]</p>
-        </div>
+        <div class="card gold-border"><span class="rank-tag">Owner / Founder</span><h3>[Owner Name]</h3><p>Executive oversight.</p></div>
+        <div class="card gold-border"><span class="rank-tag">Co-Owner &amp; PSD Lead</span><h3>Smokey</h3><p>Community operations and PSD oversight.</p></div>
+        <div class="card gold-border"><span class="rank-tag">Deputy Command</span><h3>[Open Slot]</h3><p>Session coordination.</p></div>
       </div>
     </section>
 
-    <!-- DEPARTMENTS -->
     <section id="view-departments" class="view">
-      <div class="hero">
-        <span class="pill">Active Divisions</span>
-        <h2>Rookie Los Angeles Departments</h2>
-        <p>Explore our core departments and review operational standards before applying in the Discord server.</p>
-      </div>
-
+      <div class="hero"><span class="pill">Active Divisions</span><h2>Rookie Los Angeles Departments</h2></div>
       <div class="grid-3">
-        <div class="card blue-border">
-          <h3>Los Angeles Police Department</h3>
-          <p>Primary city law enforcement handling patrol, traffic enforcement, and tactical response.</p>
-          <a class="btn btn-outline" href="https://docs.google.com" target="_blank">View SOPs</a>
-        </div>
-        <div class="card blue-border">
-          <h3>LA County Sheriff's Department</h3>
-          <p>County-wide law enforcement, corrections, and specialized support units.</p>
-          <a class="btn btn-outline" href="https://docs.google.com" target="_blank">View SOPs</a>
-        </div>
-        <div class="card blue-border">
-          <h3>California Highway Patrol</h3>
-          <p>Highway safety, pursuit intervention, and state-level traffic enforcement.</p>
-          <a class="btn btn-outline" href="https://docs.google.com" target="_blank">View SOPs</a>
-        </div>
-        <div class="card blue-border">
-          <h3>LA Fire &amp; EMS</h3>
-          <p>Emergency medical response, fire suppression, and rescue operations.</p>
-          <a class="btn btn-outline" href="https://docs.google.com" target="_blank">View SOPs</a>
-        </div>
-        <div class="card gold-border">
-          <h3>Professional Standards (IA)</h3>
-          <p>Internal oversight, SOP compliance, staff audits, and confidential investigations.</p>
-          <button class="btn btn-gold" onclick="switchView('ia')">Open IA Portal</button>
-        </div>
+        <div class="card blue-border"><h3>Los Angeles Police Department</h3><a class="btn btn-outline" href="https://docs.google.com" target="_blank" rel="noopener noreferrer">View SOPs</a></div>
+        <div class="card blue-border"><h3>LA County Sheriff's Department</h3><a class="btn btn-outline" href="https://docs.google.com" target="_blank" rel="noopener noreferrer">View SOPs</a></div>
+        <div class="card blue-border"><h3>California Highway Patrol</h3><a class="btn btn-outline" href="https://docs.google.com" target="_blank" rel="noopener noreferrer">View SOPs</a></div>
       </div>
     </section>
-
   </main>
 
-  <footer>
-    &copy; 2026 Rookie Los Angeles Roleplay Community &bull; Professional Standards Division &bull; All rights reserved.
-  </footer>
+  <footer>&copy; 2026 Rookie Los Angeles Roleplay Community &bull; Professional Standards Division</footer>
 
   <script>
-    // Change these PINs whenever you want
-    const STATION_PINS = {
-      staff: 'RLA-2026',
-      psd: 'PSD-2026'
-    };
-
+    const STATION_PINS = { staff: 'RLA-2026', psd: 'PSD-2026' };
     let currentAccess = null;
-
     function switchView(viewId) {
       document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
       document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
-
       const targetView = document.getElementById('view-' + viewId);
       if (targetView) targetView.classList.add('active');
-
       const targetBtn = document.querySelector(`.nav-btn[data-target="${viewId}"]`);
       if (targetBtn) targetBtn.classList.add('active');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-
     function unlockStation() {
       const pin = document.getElementById('station-pin-input').value.trim();
       const err = document.getElementById('gate-error');
-
-      if (pin === STATION_PINS.psd) {
-        currentAccess = 'psd';
-      } else if (pin === STATION_PINS.staff) {
-        currentAccess = 'staff';
-      } else {
-        err.style.display = 'block';
-        return;
-      }
-
+      if (pin === STATION_PINS.psd) currentAccess = 'psd';
+      else if (pin === STATION_PINS.staff) currentAccess = 'staff';
+      else { err.style.display = 'block'; return; }
       err.style.display = 'none';
       document.getElementById('station-gate').style.display = 'none';
       document.getElementById('station-unlocked').style.display = 'block';
-      document.getElementById('access-level-badge').textContent =
-        currentAccess === 'psd' ? '✓ Access Granted: Internal Affairs & Command' : '✓ Access Granted: Staff & Patrol';
+      document.getElementById('access-level-badge').textContent = currentAccess === 'psd' ? '✓ Access Granted: Internal Affairs & Command' : '✓ Access Granted: Staff & Patrol';
     }
-
-    function lockStation() {
-      currentAccess = null;
-      document.getElementById('station-pin-input').value = '';
-      document.getElementById('station-unlocked').style.display = 'none';
-      document.getElementById('station-gate').style.display = 'block';
-    }
-
-    function switchStation(panelId, btn) {
-      document.querySelectorAll('.station-panel').forEach(p => p.classList.remove('active'));
-      document.querySelectorAll('.sub-tab').forEach(b => b.classList.remove('active'));
-      document.getElementById(panelId).classList.add('active');
-      btn.classList.add('active');
-    }
-
-    function generateIALog() {
-      const caseNum = document.getElementById('ia-case').value.trim() || 'PSD-2026-XXX';
-      const agent = document.getElementById('ia-agent').value.trim() || 'N/A';
-      const subject = document.getElementById('ia-subject').value.trim() || 'N/A';
-      const status = document.getElementById('ia-status').value;
-      const summary = document.getElementById('ia-summary').value.trim() || 'No details provided.';
-
-      document.getElementById('ia-output').textContent =
-`**INTERNAL AFFAIRS — CASE REPORT**
-**Case ID:** \`${caseNum}\`
-**Investigating Agent:** ${agent}
-**Subject:** ${subject}
-**Status:** ${status}
-**Summary / Findings:**
-${summary}`;
-    }
-
-    function generatePatrolLog() {
-      const officer = document.getElementById('patrol-officer').value.trim() || 'N/A';
-      const dept = document.getElementById('patrol-dept').value;
-      const suspect = document.getElementById('patrol-suspect').value.trim() || 'N/A';
-      const charges = document.getElementById('patrol-charges').value.trim() || 'N/A';
-      const narrative = document.getElementById('patrol-narrative').value.trim() || 'No narrative provided.';
-
-      document.getElementById('patrol-output').textContent =
-`**PATROL DIVISION — INCIDENT REPORT**
-**Officer / Callsign:** ${officer}
-**Department:** ${dept}
-**Suspect / Involved:** ${suspect}
-**Location / Charges:** ${charges}
-**Narrative:**
-${narrative}`;
-    }
-
-    function generateStaffLog() {
-      const issuer = document.getElementById('staff-issuer').value.trim() || 'N/A';
-      const member = document.getElementById('staff-member').value.trim() || 'N/A';
-      const action = document.getElementById('staff-action').value;
-      const rule = document.getElementById('staff-rule').value.trim() || 'N/A';
-      const notes = document.getElementById('staff-notes').value.trim() || 'No notes provided.';
-
-      document.getElementById('staff-output').textContent =
-`**DISCIPLINARY / PUNISHMENT LOG**
-**Issued By:** ${issuer}
-**Member Disciplined:** ${member}
-**Action Taken:** ${action}
-**SOP / Rule Violated:** ${rule}
-**Notes / Evidence:**
-${notes}`;
-    }
-
-    function copyText(elementId, msgId) {
-      const text = document.getElementById(elementId).textContent;
-      navigator.clipboard.writeText(text).then(() => {
-        const msg = document.getElementById(msgId);
-        msg.style.display = 'inline';
-        setTimeout(() => { msg.style.display = 'none'; }, 2000);
-      });
-    }
-
+    function lockStation() { currentAccess = null; document.getElementById('station-pin-input').value = ''; document.getElementById('station-unlocked').style.display = 'none'; document.getElementById('station-gate').style.display = 'block'; }
+    function switchStation(panelId, btn) { document.querySelectorAll('.station-panel').forEach(p => p.classList.remove('active')); document.querySelectorAll('.sub-tab').forEach(b => b.classList.remove('active')); document.getElementById(panelId).classList.add('active'); btn.classList.add('active'); }
+    function generateIALog() { document.getElementById('ia-output').textContent = `**INTERNAL AFFAIRS — CASE REPORT**\n**Case ID:** \`${document.getElementById('ia-case').value || 'PSD-2026-XXX'}\`\n**Agent:** ${document.getElementById('ia-agent').value || 'N/A'}\n**Subject:** ${document.getElementById('ia-subject').value || 'N/A'}\n**Status:** ${document.getElementById('ia-status').value}\n**Summary:**\n${document.getElementById('ia-summary').value || 'No details provided.'}`; }
+    function generatePatrolLog() { document.getElementById('patrol-output').textContent = `**PATROL DIVISION — INCIDENT REPORT**\n**Officer:** ${document.getElementById('patrol-officer').value || 'N/A'}\n**Department:** ${document.getElementById('patrol-dept').value}\n**Suspect:** ${document.getElementById('patrol-suspect').value || 'N/A'}\n**Charges:** ${document.getElementById('patrol-charges').value || 'N/A'}\n**Narrative:**\n${document.getElementById('patrol-narrative').value || 'No narrative provided.'}`; }
+    function generateStaffLog() { document.getElementById('staff-output').textContent = `**DISCIPLINARY / PUNISHMENT LOG**\n**Issued By:** ${document.getElementById('staff-issuer').value || 'N/A'}\n**Member:** ${document.getElementById('staff-member').value || 'N/A'}\n**Action:** ${document.getElementById('staff-action').value}\n**Rule:** ${document.getElementById('staff-rule').value || 'N/A'}\n**Notes:**\n${document.getElementById('staff-notes').value || 'No notes provided.'}`; }
+    function copyText(elementId, msgId) { navigator.clipboard.writeText(document.getElementById(elementId).textContent).then(() => { const msg = document.getElementById(msgId); msg.style.display = 'inline'; setTimeout(() => { msg.style.display = 'none'; }, 2000); }); }
     function lookupCase() {
       const input = document.getElementById('lookup-input').value.trim().toUpperCase();
       const box = document.getElementById('lookup-result');
       box.style.display = 'block';
-
-      const cases = {
-        'IA-2026-001': '<strong>Status:</strong> Closed — Resolved<br><strong>Division:</strong> Professional Standards<br><strong>Note:</strong> Final determination filed with High Command.',
-        'PSD-2026-014': '<strong>Status:</strong> Open — Under Active Review<br><strong>Division:</strong> Professional Standards<br><strong>Note:</strong> Evidence is currently being reviewed by IA Investigators.'
-      };
-
-      if (cases[input]) {
-        box.innerHTML = cases[input];
-        box.style.borderColor = '#d4af37';
-      } else {
-        box.innerHTML = 'No public case record found for that ID. Please double-check the case number or open a ticket in Discord.';
-        box.style.borderColor = '#ef4444';
-      }
+      const cases = { 'IA-2026-001': '<strong>Status:</strong> Closed — Resolved', 'PSD-2026-014': '<strong>Status:</strong> Open — Under Active Review' };
+      if (cases[input]) { box.innerHTML = cases[input]; box.style.borderColor = '#d4af37'; }
+      else { box.innerHTML = 'No public case record found for that ID.'; box.style.borderColor = '#ef4444'; }
     }
   </script>
 </body>
