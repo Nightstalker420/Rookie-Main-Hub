@@ -79,12 +79,6 @@
       overflow: hidden;
     }
 
-    .badge img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
     .brand-text h1 {
       font-size: 18px;
       font-weight: 800;
@@ -146,16 +140,10 @@
 
     .view {
       display: none;
-      animation: fadeIn 0.2s ease-in-out;
     }
 
     .view.active {
       display: block;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(4px); }
-      to { opacity: 1; transform: translateY(0); }
     }
 
     .hero {
@@ -443,15 +431,39 @@
       </div>
 
       <nav>
-        <button class="nav-btn active" data-target="home" onclick="switchView('home')">Home</button>
-        <button class="nav-btn" data-target="station" onclick="switchView('station')">Personnel Station</button>
-        <button class="nav-btn ia-tab" data-target="ia" onclick="switchView('ia')">Internal Affairs (PSD)</button>
-        <button class="nav-btn" data-target="roster" onclick="switchView('roster')">Chain of Command</button>
-        <button class="nav-btn" data-target="departments" onclick="switchView('departments')">Departments</button>
+        <button type="button" class="nav-btn active" data-target="home" onclick="switchView('home')">Home</button>
+        <button type="button" class="nav-btn" data-target="station" onclick="switchView('station')">Personnel Station</button>
+        <button type="button" class="nav-btn ia-tab" data-target="ia" onclick="switchView('ia')">Internal Affairs (PSD)</button>
+        <button type="button" class="nav-btn" data-target="roster" onclick="switchView('roster')">Chain of Command</button>
+        <button type="button" class="nav-btn" data-target="departments" onclick="switchView('departments')">Departments</button>
       </nav>
     </div>
   </header>
 
   <main>
 
-    <!-- MAIN HOME
+    <!-- HOME -->
+    <section id="view-home" class="view active">
+      <div class="hero">
+        <span class="pill">Official Community Portal</span>
+        <h2>High Standards. Realistic Operations. Accountability.</h2>
+        <p>
+          Welcome to <strong>Rookie Los Angeles</strong>. Access the locked Personnel Station, review the Chain of Command, file an Internal Affairs report, or explore our active divisions.
+        </p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" onclick="switchView('station')">Open Personnel Station</button>
+          <button type="button" class="btn btn-gold" onclick="switchView('ia')">Internal Affairs Portal</button>
+          <button type="button" class="btn btn-outline" onclick="switchView('roster')">View Roster</button>
+          <a class="btn btn-outline" href="https://discord.gg/bq2AMJq9SW" target="_blank" rel="noopener noreferrer">Join Discord Server</a>
+        </div>
+      </div>
+
+      <div class="notice-box">
+        <strong>Recruitment Notice:</strong> All new members joining the Rookie Los Angeles Discord server must complete a <strong>short application upon joining</strong> before being fully accepted.
+      </div>
+
+      <h3 class="section-title">Quick Access</h3>
+      <div class="grid-3">
+        <div class="card blue-border">
+          <h3>Division Personnel Station</h3>
+          <p>PIN-protected workspace for Internal Affairs, Patrol, Command, and Staff to generate formatted Discord logs.</p
